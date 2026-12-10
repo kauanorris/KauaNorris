@@ -6,7 +6,7 @@ Sou apaixonado por desenvolvimento web, IA, jogos, etc. e adoro criar soluções
 
 ## 🛠️ Languages  
 
-![Tecnologias](https://skillicons.dev/icons?i=js,html,css,react,nodejs,python,git,github&theme=light)  
+![Languages](https://skillicons.dev/icons?i=js,html,css,python&theme=light)  
 
 ## 🛠️ Frameworks
 
